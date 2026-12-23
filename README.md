@@ -1,4 +1,4 @@
-# C-Banking-Program
+# C++ Banking Program
 
 ## Overview 
 A very basic banking program that stores accounts with the ability to make deposits and withdrawals to them. This project is just to reflect my progress with learning C++. 
